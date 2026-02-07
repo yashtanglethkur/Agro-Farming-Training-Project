@@ -1,0 +1,173 @@
+@import
+url('https://fonts.googleapis.com/css2?family=Spectral&display=swap');
+ *{
+ margin: 0;
+ padding: 0;
+ }
+ html{
+ scroll-behavior: smooth;
+ }
+ /*fixed box*/
+ div.header_sec{
+ width: 100%;
+ position: sticky;
+ top: 0;
+ background-image: radial-gradient(rgb(210, 255,
+77),rgb(204, 255, 51),rgb(198, 255, 26));
+ }
+ /*navigation bar*/
+ #navbar{
+ display: flex;
+ width: 100%;
+ height: 70px;
+ line-height: 70px;
+ /*background-color: rgba(0, 0, 0, 0.2);*/
+ background-color: #26734d;
+ }
+ /*logo side box*/
+ .logo-div{
+ display: flex;
+ width: 30%;
+ height: 100%;
+ }
+ .logo-div img{
+ padding: 10px 0px 10px 50px;
+ }
+ .logo-div h2{
+ text-decoration: none;
+ color: white;
+ }
+ /*nav item*/
+ .menu-bar{
+ display: flex;
+ height: 100%;
+ padding-left: 300px;
+ }
+ .menu-bar a{
+ font-family: 'Spectral', serif;
+ font-size: 25px;
+ padding: 0px 17px;
+ color: white;
+ text-decoration: none;
+ }
+ .menu-bar a:hover{
+ background-color: #339966;
+ }
+ .form_booking{
+ width: 100%;
+ height: cover;
+ display: flex;
+ font-family: 'Spectral', serif;
+ background-image: linear-gradient(to left, rgb(121, 210,
+166),rgb(64, 191, 128),rgb(51, 153, 102));
+ }
+ .form_booking_text{
+ width: 50%;
+ }
+ .form_booking_text_1{
+ width: 30%;
+ height: 20px;
+ display: flex;
+ margin-top: 10%;
+ margin-left: 10%;
+ background-color: #ffff00;
+ justify-content: center;
+ align-items: center;
+ border-radius: 3px;
+ }
+ .form_booking_text_1 font{
+ padding: 1px 1px;
+ opacity: 0.9;
+ }
+ .form_booking_text_2{
+ width: 80%;
+ margin: 0px auto;
+ }
+ .form_booking_text_2 font{
+ display: block;
+ font-size: 60px;
+ font-weight: bold;
+ color: white;
+ }
+ .line_h{
+ width: 80%;
+ height: 10px;
+ margin: 0px auto;
+ background-color: #ffff00;
+ }
+ .form_booking_text_3{
+ width: 80%;
+ height: 100px;
+ margin: 30px auto;
+ color: white;
+
+ }
+ .form_booking_text_3 font{
+ font-weight: normal;
+ font-size: 22px;
+ }
+ .form_booking_sec{
+ width: 35%;
+ margin: 2% auto 2% auto;
+ box-shadow: 0px 0px 10px grey;
+ background-color: #66cc99;
+ padding-top: 21px;
+ padding-bottom: 21px;
+ }
+ .form_border{
+ display: flex;
+ width: 90%;
+ margin: 5px auto;
+ }
+ .form_input_n{
+ display: block;
+ width: 50%;
+ font-size: 18px;
+ }
+ .form_input_n input,
+ .form_input_n select{
+ width: 90%;
+ height: 30px;
+ padding-left: 10px;
+ font-size: 15px;
+ border: none;
+ outline: none;
+ border-radius: 3px;
+ background-color: white;
+ }
+ .form_input{
+ width: 90%;
+ margin: 10px auto;
+ font-size: 18px;
+ }
+ .form_input input,
+ .form_input select{
+ width: 95%;
+ height: 30px;
+ padding-left: 10px;
+ font-size: 15px;
+ border: none;
+ outline: none;
+ border-radius: 3px;
+ background-color: white;
+ }
+ .btn-form-book{
+ display: flex;
+ width: 100px;
+ margin: 20px auto 0px auto;
+ padding: 5px 20px;
+ border-radius: 20px;
+ background-color: #26734d;
+ align-items: center;
+ justify-content: center;
+ border: none;
+ outline: none;
+ }
+ .btn-form-book a{
+ text-decoration: none;
+ font-size: 20px;
+ color: white;
+ }
+ .btn-form-book:hover{
+ box-shadow: 0px 0px 10px #26734d;
+ } 

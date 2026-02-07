@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Spectral&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+nav {
+    float: left;
+    display: flex;
+    width: 100%;
+    height: 70px;
+    line-height: 70px;
+    background-color: rgba(0, 0, 0, 0.2);
+    position: fixed;
+}
+
+.logo-div {
+    float: left;
+    width: 30%;
+    height: 100%;
+}
+
+.logo {
+    float: left;
+    width: 100px;
+    height: 50px;
+    padding: 10px 0px 10px 50px;
+}
+
+nav div h2 {
+    color: white;
+}
+
+.menu-bar {
+    display: flex;
+    padding-left: 300px;
+}
+
+nav div a {
+    font-family: 'Spectral', serif;
+    font-size: 25px;
+    padding: 0px 17px;
+    color: white;
+    text-decoration: none;
+}
+
+.active {
+    background-color: #9bcc3f;
+}
+
+nav div a:hover {
+    background-color: #9bcc3f;
+}
+
+/*Contact-us pg*/
+.contact-us {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    background-image: url(img/con-img.jpg);
+    background-size: cover;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.con-nav {
+    float: left;
+    display: inline-block;
+    width: 100%;
+    height: 80px;
+}
+
+.con-cont {
+    float: left;
+    width: 90%;
+    height: 80vh;
+    margin: 3% auto;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.2), rgba(255, 255,
+                255, 0.5), rgba(255, 255, 255, 0.8));
+    box-shadow: 0px 0px 15px black;
+}
+
+.con-h h1 {
+    color: #0d3300;
+    font-size: 60px;
+    font-family: 'Spectral', serif;
+}
+
+.con-h {
+    width: 100%;
+    height: 30%;
+    text-align: center;
+}
+
+.con-h h3 {
+    margin-top: -10px;
+    color: #0d3300;
+    font-family: 'Spectral', serif;
+}
+
+.con-h h3::before {
+    content: '';
+    position: absolute;
+    width: 800px;
+    height: 3px;
+    background-color: #0d3300;
+    left: 50%;
+    top: 37%;
+    transform: translateX(-50%);
+}
+
+.con-content {
+    width: 100%;
+    height: 70%;
+    display: flex;
+}
+
+.con-form {
+    width: 30%;
+    height: 100%;
+}
+
+.con-form-cont {
+    text-align: center;
+}
+
+.con-ad {
+    width: 30%;
+    height: 100%;
+}
+
+.con-que {
+    width: 40%;
+    height: 100%;
+}
+
+.message-form {
+    width: 90%;
+    height: 100%;
+    margin: 5%;
+}
+
+.message-form input,
+.message-form textarea {
+    width: 60%;
+    border-radius: 10px;
+    padding: 10px;
+    border: none;
+    outline: none;
+    box-shadow: 0px 0px 20px black;
+}
+
+.message-form textarea {
+    resize: none;
+}
+
+.btn-send {
+    padding: 10px 30px;
+    font-size: 18px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px black;
+    background-color: #9bcc3f;
+    color: white;
+    opacity: 0.9;
+}
+
+.btn-send:hover {
+    opacity: 1;
+    cursor: pointer;
+}
+
+.con-ad {
+    text-align: center;
+}
+
+.con-ad h2 {
+    margin-top: 4%;
+    color: #181b18;
+}
+
+.con-ad-ph-aj {
+    display: flex;
+    margin: 10px 30px;
+    line-height: 30px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 10px;
+    justify-content: center;
+}
+
+.con-ad-ph {
+    margin-top: 3%;
+    padding-top: 1%;
+}
+
+.con-ad-ph a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    padding-left: 10px;
+}
+
+.con-ad-ad {
+    margin-top: 2%;
+    padding: 5px 20px;
+    font-family: 'Spectral', serif;
+}
+
+.con-que {
+    font-family: 'Spectral', serif;
+}
+
+.con-que h1 {
+    margin-top: 2%;
+    padding: 0px 15%;
+}
+
+.con-que h4 {
+    padding: 0px 20%;
+}
+
+.con-que-1 {
+    width: 90%;
+    margin: 3% auto;
+}
